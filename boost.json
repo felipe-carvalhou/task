@@ -1,0 +1,13 @@
+{
+    "agents": [
+        "codex",
+        "copilot",
+        "gemini"
+    ],
+    "editors": [
+        "codex",
+        "gemini"
+    ],
+    "guidelines": [],
+    "sail": true
+}
